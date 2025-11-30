@@ -1,0 +1,45 @@
+  :root{--bg:#010014;--card:#07061a;--neon:#b8ff00;--neon2:#b8ff00;--muted:#9aa5b1}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial}
+    body{margin:0;min-height:100vh;background:black;}
+    .wrap{width:100%;max-width:980px}
+    .card{background: black;
+    border-radius: 16px;
+    padding: 26px;
+    box-shadow: 0 12px 40px #0000;
+    margin-bottom: 8em;
+    justify-content: center;
+    display: grid;
+    text-align: center;
+
+}
+.thank h1{
+   color: #b8ff00;
+    text-align: center;
+}
+.container{
+   text-align: center;
+    color: white;
+    background: black;
+    padding: 2em;
+    position: relative;
+    top: 11em;
+}
+.btn h5{
+    background: #b8ff00;
+    padding: 1em;
+    width: 30%;
+    border-radius: 1em;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    justify-self: center;
+}
+.btn h5:hover{
+    color: white;
+    border: 1px solid #b8ff00;
+    background: black;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
